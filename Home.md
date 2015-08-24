@@ -10,7 +10,7 @@ RtOM을 사용하기 위해서는 클래스패스 상에 RDF-object-mapper-x.y.z
 
 ##Download Jar File
 [Github](https://github.com/kwSeo/RDF-Object-Mapper)의 릴리스 목록을 확인해보면 jar파일을 다운받을 수 있다. 
-[다운로드](https://github.com/kwSeo/RDF-Object-Mapper/releases)
+[다운로드](https://github.com/kwSeo/RDF-Object-Mapper/releases) RDF-object-mapper-1.0.0.jar와 lib폴더의 필요 라이브러리들을 클래스패스(또는 Java 빌드 패스)에 추가해준다.
 
 ##Maven
 준비 중입니다...
