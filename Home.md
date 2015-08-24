@@ -14,3 +14,6 @@ RDF-object-mapper-1.0.0.jar와 lib폴더의 필요 라이브러리들을 클래�
 
 ##Maven
 준비 중입니다...
+
+##Gradle
+준비 중입니다...
